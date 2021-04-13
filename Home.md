@@ -1,6 +1,41 @@
 # Welcome to the sports wiki!
 
 ## Team Abbreviations by Sport
+
+### NFL Teams
+- Arizona Cardinals - ARI
+- Atlanta Falcons - ATL
+- Baltimore Ravens - BAL
+- Buffalo Bills - BUF
+- Carolina Panthers - 
+- Chicago Bears - 
+- Cincinnati Bengals - 
+- Cleveland Browns - 
+- Dallas Cowboys - 
+- Denver Broncos - 
+- Detroit Lions - 
+- Green Bay Packers - 
+- Houston Texans - 
+- Indianapolis Colts - 
+- Jacksonville Jaguars - 
+- Kansas City Chiefs - 
+- Las Vegas Raiders - 
+- Los Angeles Chargers - 
+- Los Angeles Rams - 
+- Miami Dolphins - 
+- Minnesota Vikings - 
+- New England Patriots - 
+- New Orleans Saints - 
+- New York Giants - 
+- New York Jets - 
+- Philadelphia Eagles - 
+- Pittsburgh Steelers - 
+- San Francisco 49ers - 
+- Seattle Seahawks - 
+- Tampa Bay Buccaneers - 
+- Tennessee Titans - 
+- Washington Football Team - 
+
 ### MLB Teams
 - Atlanta Braves - ATL
 - Baltimore Orioles - BAL
@@ -19,3 +54,66 @@
 - New York Mets - NYM
 - New York Yankees - NYY
 - Oakland Athletics - OAK
+- Philadelphia Phillies - PHI
+- Pittsburgh Pirates - PIT
+- San Diego Padres - SD
+- Seattle Mariners - SEA
+- St. Louis Cardinals - STL
+- Texas Rangers - TEX
+- Toronto Blue Jays - TOR
+- Washington Nationals - WSH
+
+### NBA Teams
+- Atlanta Hawks - ATL
+- Brooklyn Nets - BKN
+- Chicago Bulls - CHI
+- Cleveland Cavaliers - CLE
+- Dallas Mavericks - DAL
+- Denver Nuggets - DEN
+- Detroit Pistons - DET
+- Golden State Warriors - GS
+- Houston Rockets - HOU
+- Indiana Pacers - IND
+- Los Angeles Clippers - LAC
+- Los Angeles Lakers - LAL
+- Miami Heat - MIA
+- Milwaukee Bucks - MIL
+- Minnesota Timberwolves - MIN
+- New Orleans Pelicans - NO
+- New York Knicks - NY
+- Oklahoma City Thunder - OKC
+- Orlando Magic - ORL
+- Philadelphia 76ers - PHI
+- Phoenix Suns - PHX
+- Portland Trailblazers - POR
+- Sacramento Kings - SAC
+- San Antonio Spurs - SAN
+
+### MLS Teams
+- Atlanta United FC - 
+- Austin FC - 
+- Chicago Fire - 
+- Colorado Rapids - 
+- Columbus Crew SC - 
+- D.C. United - 
+- FC Cincinatti - 
+- FC Dallas - 
+- Houston Dynamo - 
+- Inter Miami CF - 
+- LA Galaxy - 
+- Los Angeles FC - 
+- Minnesota United FC - 
+- Montreal Impact - 
+- Nashville SC - 
+- New England Revolution - 
+- New York City FC - 
+- New York Red Bulls - 
+- Orlando City SC - 
+- Philadelphia Union - 
+- Portland Timbers - 
+- Real Salt Lake - 
+- San Jose Earthquakes - 
+- Seattle Sounders FC - 
+- Sporting Kansas City - 
+- Toronto FC - 
+- Vancouver Whitecaps FC - 
